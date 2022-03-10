@@ -4,7 +4,8 @@
 
 ## Use cases
 
-- [[CreateProducerSystem]]
+- [[SendEventWithOauth2]]
+- [[SendEvent]]
 
 ## Features
 
