@@ -8,7 +8,15 @@
 
 ## Features
 
+## Settings
+
+- [[ChangeMaterialColors]]
+- [[AngularSettings]]
+
 ## For Developers
+
+- [[Requirements]]
+- [[ApplicationStartUp]]
 
 ## Api
 
