@@ -2,4 +2,4 @@
 
 In this video it will be shown how to conduce this use case.
 
-[video](https://drive.google.com/file/d/1znHp4XpueN7cjiDiGBwSCeiYtPJnRIeW/view?usp=sharing)
+:video_camera: [video](https://drive.google.com/file/d/1znHp4XpueN7cjiDiGBwSCeiYtPJnRIeW/view?usp=sharing)

@@ -1,3 +1,5 @@
-# Change system class
+# Change a system class
 
-[A user wants to change the system class.](https://duckduckgo.com)
+In this video it will be shown how to conduce this use case.
+
+:video_camera: [video](https://drive.google.com/file/d/1HkuZFbG6xujYQqm_QFY0pIfzhHHWWJzi/view?usp=sharing)

@@ -4,8 +4,14 @@
 
 ## Use cases
 
-- [[SendEventWithOauth2]]
 - [[SendEvent]]
+- [[SendEventWithOauth2]]
+- [[SendEventCustomBody]]
+- [[SendEventCustomHeadersQueryParams]]
+- [[ChangeSystemClass]]
+- [[ChangeActionSecurity]]
+- [[AuditReceivedEvents]]
+- [[StopContractExecution]]
 
 ## Features
 

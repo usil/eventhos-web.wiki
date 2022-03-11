@@ -1,0 +1,5 @@
+# Send an event from a producer to a consumer system
+
+In this video it will be shown how to conduce this use case.
+
+:video_camera: [video](https://drive.google.com/file/d/1lze2IM0vK02MErlbm7W7lntMcFI8txxA/view?usp=sharing)
