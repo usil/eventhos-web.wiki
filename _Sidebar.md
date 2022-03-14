@@ -15,6 +15,12 @@
 
 ## Features
 
+- [[LogInGuide]]
+- [[CreateResourceGuide]]
+- [[CreateRoleGuide]]
+- [[CreateClientGuide]]
+- [[CreateUserGuide]]
+
 ## Settings
 
 - [[ChangeMaterialColors]]
@@ -27,4 +33,4 @@
 
 ## Api
 
-- [eventhos-api](https://github.com/usil/eventhos-api.wiki.git)
+- [eventhos-api](https://github.com/usil/eventhos-api/wiki)
