@@ -2,7 +2,7 @@
 
 | app          | user type | feature id  | feature type | feature name       |
 | :----------- | :-------- | :---------- | :----------- | :----------------- |
-| eventhos-web | admin     | feature_011 | web          | view client secret |
+| eventhos-web | admin     | feature_010 | web          | view client secret |
 
 An admin can view the client secret of a client.
 
@@ -10,7 +10,7 @@ An admin can view the client secret of a client.
 
 ### Go to the clients page and in the table click secret key
 
-[![name-video](https://i.ibb.co/HYKX5s6/video-player.png)](http://google.com.au/)
+:video_camera: [guide video](https://drive.google.com/file/d/1llLNNwChNjhf4N9eaBriF-aUL2IcKZ-v/view?usp=sharing)
 
 ## Redactors
 

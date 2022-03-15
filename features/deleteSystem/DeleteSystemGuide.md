@@ -2,7 +2,7 @@
 
 | app          | user type | feature id  | feature type | feature name  |
 | :----------- | :-------- | :---------- | :----------- | :------------ |
-| eventhos-web | admin     | feature_023 | web          | delete system |
+| eventhos-web | admin     | feature_022 | web          | delete system |
 
 An admin can delete a system
 
@@ -15,7 +15,7 @@ An admin can delete a system
 
 ### Go to the systems page and in the table click delete
 
-[![name-video](https://i.ibb.co/HYKX5s6/video-player.png)](http://google.com.au/)
+:video_camera: [guide video](https://drive.google.com/file/d/183VGaHzGyz4o3FShb8xk-TjuC3LPcUNz/view?usp=sharing)
 
 ## Redactors
 

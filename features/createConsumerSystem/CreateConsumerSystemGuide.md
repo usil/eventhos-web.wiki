@@ -2,7 +2,7 @@
 
 | app          | user type | feature id  | feature type | feature name                |
 | :----------- | :-------- | :---------- | :----------- | :-------------------------- |
-| eventhos-web | admin     | feature_021 | web          | create consumer system form |
+| eventhos-web | admin     | feature_020 | web          | create consumer system form |
 
 An admin creates a consumer system
 
@@ -14,7 +14,7 @@ An admin creates a consumer system
 
 ### Go to the systems page and fill in the form
 
-[![name-video](https://i.ibb.co/HYKX5s6/video-player.png)](http://google.com.au/)
+:video_camera: [guide video](https://drive.google.com/file/d/1FKCrVTZ3ccj6C6inbrB5E-31jq94yDRy/view?usp=sharing)
 
 ## Redactors
 

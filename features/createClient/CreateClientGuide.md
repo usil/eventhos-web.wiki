@@ -15,11 +15,11 @@ An admin creates a client.
 
 ### Go to the clients page and click add client
 
-[![name-video](https://i.ibb.co/HYKX5s6/video-player.png)](http://google.com.au/)
+:video_camera: [guide video](https://drive.google.com/file/d/1rs_pvgSVEh8PkBRKOwsupmrvo7HBS-9J/view?usp=sharing)
 
 ### Fill in the form and create the client
 
-[![name-video](https://i.ibb.co/HYKX5s6/video-player.png)](http://google.com.au/)
+:video_camera: [guide video](https://drive.google.com/file/d/1B-jn6UM7158dh5QuskeOMN-h0EjkK-fU/view?usp=sharing)
 
 ## Redactors
 

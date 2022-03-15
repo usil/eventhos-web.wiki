@@ -2,7 +2,7 @@
 
 | app          | user type | feature id  | feature type | feature name  |
 | :----------- | :-------- | :---------- | :----------- | :------------ |
-| eventhos-web | admin     | feature_029 | web          | delete action |
+| eventhos-web | admin     | feature_028 | web          | delete action |
 
 An admin can delete an action
 
@@ -14,7 +14,7 @@ An admin can delete an action
 
 ### Go to the actions page and in the table click delete
 
-[![name-video](https://i.ibb.co/HYKX5s6/video-player.png)](http://google.com.au/)
+:video\*camera: [guide video](https://drive.google.com/file/d/16TeloHwa1AYesf4IJ-nCC5rMSu_i0jjo/view?usp=sharing)
 
 ## Redactors
 

@@ -2,7 +2,7 @@
 
 | app          | user type | feature id  | feature type | feature name       |
 | :----------- | :-------- | :---------- | :----------- | :----------------- |
-| eventhos-web | admin     | feature_027 | web          | create action form |
+| eventhos-web | admin     | feature_026 | web          | create action form |
 
 An admin can create an action.
 
@@ -14,7 +14,7 @@ An admin can create an action.
 
 ### Go to the actions page and fill in the form
 
-[![name-video](https://i.ibb.co/HYKX5s6/video-player.png)](http://google.com.au/)
+:video_camera: [guide video](https://drive.google.com/file/d/1IT8KiSzHGnuj0xDw9VHZrM3FmuN2sYAe/view?usp=sharing)
 
 ## Redactors
 

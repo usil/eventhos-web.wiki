@@ -2,7 +2,7 @@
 
 | app          | user type | feature id  | feature type | feature name     |
 | :----------- | :-------- | :---------- | :----------- | :--------------- |
-| eventhos-web | admin     | feature_028 | web          | edit action form |
+| eventhos-web | admin     | feature_027 | web          | edit action form |
 
 An admin can delete an event
 
@@ -12,13 +12,9 @@ An admin can delete an event
 
 - [[CreateActionGuide]]
 
-### Go to the actions page and in the table click edit
+### Change the needed values in the edit action form
 
-[![name-video](https://i.ibb.co/HYKX5s6/video-player.png)](http://google.com.au/)
-
-### Change the needed values in the form
-
-[![name-video](https://i.ibb.co/HYKX5s6/video-player.png)](http://google.com.au/)
+:video*camera: [guide video](https://drive.google.com/file/d/1Zc5bNY1Jdx3FesR1Lq0Y2QJJG2p8bn6*/view?usp=sharing)
 
 ## Redactors
 

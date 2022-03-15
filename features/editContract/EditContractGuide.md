@@ -2,7 +2,7 @@
 
 | app          | user type | feature id  | feature type | feature name       |
 | :----------- | :-------- | :---------- | :----------- | :----------------- |
-| eventhos-web | admin     | feature_031 | web          | edit contract form |
+| eventhos-web | admin     | feature_030 | web          | edit contract form |
 
 An admin edits a contract
 
@@ -14,11 +14,11 @@ An admin edits a contract
 
 ### Go to the contracts page and in the table click edit
 
-[![name-video](https://i.ibb.co/HYKX5s6/video-player.png)](http://google.com.au/)
+:video_camera: [guide video](https://drive.google.com/file/d/16OrzsafaLdBgdOwCRI-xA0PsWuCawpnq/view?usp=sharing)
 
 ### Change the needed values in the form
 
-[![name-video](https://i.ibb.co/HYKX5s6/video-player.png)](http://google.com.au/)
+:video_camera: [guide video](https://drive.google.com/file/d/1Cj_zejqOA7FRzJba_H-OnyrTwXJjTKiF/view?usp=sharing)
 
 ## Redactors
 

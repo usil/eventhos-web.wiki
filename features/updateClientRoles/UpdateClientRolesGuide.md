@@ -10,11 +10,11 @@ An admin updates the roles of a client.
 
 ### Go to the clients page and in the table click update actions
 
-[![name-video](https://i.ibb.co/HYKX5s6/video-player.png)](http://google.com.au/)
+:video_camera: [guide video](https://drive.google.com/file/d/1pLIY6P_WqsxxceNNaDsT19_W59LJ-ByZ/view?usp=sharing)
 
 ### Select the roles and their respective roles
 
-[![name-video](https://i.ibb.co/HYKX5s6/video-player.png)](http://google.com.au/)
+:video_camera: [guide video](https://drive.google.com/file/d/1jKD7-AZt1zH6DKmyGwHvs0jgRTAyBZuf/view?usp=sharing)
 
 ## Redactors
 

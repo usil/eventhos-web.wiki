@@ -14,11 +14,11 @@ An admin creates a subject role.
 
 ### Go to the roles page and click add role
 
-[![name-video](https://i.ibb.co/HYKX5s6/video-player.png)](http://google.com.au/)
+:video_camera: [guide video](https://drive.google.com/file/d/1XCoIUwYcz8ABlRTkz4N3m9z4qZd8WSIV/view?usp=sharing)
 
 ### Fill in the form and create the role
 
-[![name-video](https://i.ibb.co/HYKX5s6/video-player.png)](http://google.com.au/)
+:video_camera: [guide video](https://drive.google.com/file/d/1TFd6R8KyxH72IrkT5VyHCiXmW0veyhqY/view?usp=sharing)
 
 ## Redactors
 

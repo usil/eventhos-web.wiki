@@ -2,7 +2,7 @@
 
 | app          | user type | feature id  | feature type | feature name     |
 | :----------- | :-------- | :---------- | :----------- | :--------------- |
-| eventhos-web | admin     | feature_034 | web          | view events logs |
+| eventhos-web | admin     | feature_032 | web          | view events logs |
 
 An admin edits an event
 
@@ -10,19 +10,19 @@ An admin edits an event
 
 ### Go to the events logs page
 
-[![name-video](https://i.ibb.co/HYKX5s6/video-player.png)](http://google.com.au/)
+:video_camera: [guide video](https://drive.google.com/file/d/1z6qNKeF0HM9QQGlDuHdynsXsUrNzpgTx/view?usp=sharing)
 
 ### Use the filters for the table
 
-[![name-video](https://i.ibb.co/HYKX5s6/video-player.png)](http://google.com.au/)
+:video_camera: [guide video](https://drive.google.com/file/d/1z6qNKeF0HM9QQGlDuHdynsXsUrNzpgTx/view?usp=sharing)
 
 ### Access the received event details
 
-[![name-video](https://i.ibb.co/HYKX5s6/video-player.png)](http://google.com.au/)
+:video_camera: [guide video](https://drive.google.com/file/d/1vA3wHa0vE1Z7hqxUAoKIfxoVQAintWtF/view?usp=sharing)
 
 ### Access the executed contracts details
 
-[![name-video](https://i.ibb.co/HYKX5s6/video-player.png)](http://google.com.au/)
+:video_camera: [guide video](https://drive.google.com/file/d/1r3uLhn3jXJjtduyD4Nkp-NEmq4DMZA0A/view?usp=sharing)
 
 ## Redactors
 

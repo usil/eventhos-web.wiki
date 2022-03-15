@@ -1,8 +1,8 @@
 # Delete client: User guide video
 
-| app          | user type | feature id  | feature type | feature name |
-| :----------- | :-------- | :---------- | :----------- | :----------- |
-| eventhos-web | admin     | feature_018 | web          | delete role  |
+| app          | user type | feature id  | feature type | feature name  |
+| :----------- | :-------- | :---------- | :----------- | :------------ |
+| eventhos-web | admin     | feature_017 | web          | delete client |
 
 An admin can delete a client.
 
@@ -10,7 +10,7 @@ An admin can delete a client.
 
 ### Go to the clients page and in the table click delete client
 
-[![name-video](https://i.ibb.co/HYKX5s6/video-player.png)](http://google.com.au/)
+:video_camera: [guide video](https://drive.google.com/file/d/1zq6DopmAuUBfcMRP3PQpeIqUvRrYQP2S/view?usp=sharing)
 
 ## Redactors
 

@@ -2,7 +2,7 @@
 
 | app          | user type | feature id  | feature type | feature name                         |
 | :----------- | :-------- | :---------- | :----------- | :----------------------------------- |
-| eventhos-web | admin     | feature_012 | web          | change client long live token secret |
+| eventhos-web | admin     | feature_011 | web          | change client long live token secret |
 
 An admin add or remove a long live token from a client.
 
@@ -10,11 +10,7 @@ An admin add or remove a long live token from a client.
 
 ### Go to the clients page and in the table click generate long live token
 
-[![name-video](https://i.ibb.co/HYKX5s6/video-player.png)](http://google.com.au/)
-
-### Go to the clients page and in the table click remove long live token
-
-[![name-video](https://i.ibb.co/HYKX5s6/video-player.png)](http://google.com.au/)
+:video_camera: [guide video](https://drive.google.com/file/d/1PgoGMXFy1kccOV_MEw7UxBtFTLopUY5o/view?usp=sharing)
 
 ## Redactors
 

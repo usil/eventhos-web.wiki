@@ -12,7 +12,7 @@ Login with an username and a password into the eventhos platform.
 
 Enter your user credentials and press enter.
 
-[![name-video](https://i.ibb.co/HYKX5s6/video-player.png)](http://google.com.au/)
+:video_camera: [guide video](https://drive.google.com/file/d/17OYgBSSYgqcildRLks7Y3818xi3axun9/view?usp=sharing)
 
 ## Redactors
 

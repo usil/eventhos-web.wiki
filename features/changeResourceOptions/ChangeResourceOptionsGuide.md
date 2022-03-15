@@ -10,11 +10,11 @@ An admin changes the options of an application resource.
 
 ### Go to the application resource page and in the table click options
 
-[![name-video](https://i.ibb.co/HYKX5s6/video-player.png)](http://google.com.au/)
+:video_camera: [guide video](https://drive.google.com/file/d/1OBfh-U3nahjSY6nFYn-l6cTa2ZvJQm1B/view?usp=sharing)
 
 ### Fill in the form to add an option or click '-' to remove one
 
-[![name-video](https://i.ibb.co/HYKX5s6/video-player.png)](http://google.com.au/)
+:video_camera: [guide video](https://drive.google.com/file/d/1VkyZYWQu4tnrEuHGeRAFABlGB6YVPFkq/view?usp=sharing)
 
 ## Redactors
 

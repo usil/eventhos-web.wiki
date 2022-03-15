@@ -2,7 +2,7 @@
 
 | app          | user type | feature id  | feature type | feature name |
 | :----------- | :-------- | :---------- | :----------- | :----------- |
-| eventhos-web | admin     | feature_026 | web          | delete event |
+| eventhos-web | admin     | feature_025 | web          | delete event |
 
 An admin can delete an event
 
@@ -14,7 +14,7 @@ An admin can delete an event
 
 ### Go to the events page and in the table click delete
 
-[![name-video](https://i.ibb.co/HYKX5s6/video-player.png)](http://google.com.au/)
+:video_camera: [guide video](https://drive.google.com/file/d/1L3Fo7DQ14V6uRGChdn1aYq0elUS1wz3i/view?usp=sharing)
 
 ## Redactors
 

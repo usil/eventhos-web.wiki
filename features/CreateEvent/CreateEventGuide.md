@@ -2,7 +2,7 @@
 
 | app          | user type | feature id  | feature type | feature name      |
 | :----------- | :-------- | :---------- | :----------- | :---------------- |
-| eventhos-web | admin     | feature_024 | web          | create event form |
+| eventhos-web | admin     | feature_023 | web          | create event form |
 
 An admin creates an event
 
@@ -14,7 +14,7 @@ An admin creates an event
 
 ### Go to the events page and fill in the form
 
-[![name-video](https://i.ibb.co/HYKX5s6/video-player.png)](http://google.com.au/)
+:video_camera: [guide video](https://drive.google.com/file/d/14dgUu83ZtR0a7Itlej-iDwijEfVo8AJ5/view?usp=sharing)
 
 ## Redactors
 

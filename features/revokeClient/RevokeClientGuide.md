@@ -1,8 +1,8 @@
 # Revoke client: User guide video
 
-| app          | user type | feature id  | feature type | feature name                         |
-| :----------- | :-------- | :---------- | :----------- | :----------------------------------- |
-| eventhos-web | admin     | feature_013 | web          | change client long live token secret |
+| app          | user type | feature id  | feature type | feature name  |
+| :----------- | :-------- | :---------- | :----------- | :------------ |
+| eventhos-web | admin     | feature_012 | web          | revoke client |
 
 An admin can revoke a client access.
 
@@ -10,7 +10,7 @@ An admin can revoke a client access.
 
 ### Go to the clients page and in the table click revoke client
 
-[![name-video](https://i.ibb.co/HYKX5s6/video-player.png)](http://google.com.au/)
+:video_camera: [guide video](https://drive.google.com/file/d/1oUOV4WlmL0d9ER4iVtk_rI3qgwC5K9__/view?usp=sharing)
 
 ## Redactors
 

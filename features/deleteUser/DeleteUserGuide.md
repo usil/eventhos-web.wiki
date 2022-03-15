@@ -2,7 +2,7 @@
 
 | app          | user type | feature id  | feature type | feature name |
 | :----------- | :-------- | :---------- | :----------- | :----------- |
-| eventhos-web | admin     | feature_019 | web          | delete role  |
+| eventhos-web | admin     | feature_018 | web          | delete role  |
 
 An admin can delete a user.
 
@@ -10,7 +10,7 @@ An admin can delete a user.
 
 ### Go to the users page and in the table click delete user
 
-[![name-video](https://i.ibb.co/HYKX5s6/video-player.png)](http://google.com.au/)
+:video_camera: [guide video](https://drive.google.com/file/d/11v56-VdAdI8HNo_cHEGcLXkqhVlBTIx9/view?usp=sharing)
 
 ## Redactors
 

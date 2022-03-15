@@ -2,7 +2,7 @@
 
 | app          | user type | feature id  | feature type | feature name     |
 | :----------- | :-------- | :---------- | :----------- | :--------------- |
-| eventhos-web | admin     | feature_022 | web          | edit system form |
+| eventhos-web | admin     | feature_021 | web          | edit system form |
 
 An admin edits a system
 
@@ -15,11 +15,11 @@ An admin edits a system
 
 ### Go to the systems page and in the table click edit
 
-[![name-video](https://i.ibb.co/HYKX5s6/video-player.png)](http://google.com.au/)
+:video_camera: [guide video](https://drive.google.com/file/d/14mPaTtRpm3jQjI-_aHNQkJo-EYnyfreK/view?usp=sharing)
 
 ### Change the needed values in the form
 
-[![name-video](https://i.ibb.co/HYKX5s6/video-player.png)](http://google.com.au/)
+:video_camera: [guide video](https://drive.google.com/file/d/1cSaKAvSGTIvdoCKN-1BM2dpAYXynMrvh/view?usp=sharing)
 
 ## Redactors
 

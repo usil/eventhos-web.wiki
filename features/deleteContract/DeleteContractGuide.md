@@ -2,7 +2,7 @@
 
 | app          | user type | feature id  | feature type | feature name    |
 | :----------- | :-------- | :---------- | :----------- | :-------------- |
-| eventhos-web | admin     | feature_032 | web          | delete contract |
+| eventhos-web | admin     | feature_031 | web          | delete contract |
 
 An admin can delete an event
 
@@ -14,7 +14,7 @@ An admin can delete an event
 
 ### Go to the contracts page and in the table click delete
 
-[![name-video](https://i.ibb.co/HYKX5s6/video-player.png)](http://google.com.au/)
+:video_camera: [guide video](https://drive.google.com/file/d/1SSbNDVAxhCG-UYvljLk9Or0ma7SAA-i1/view?usp=sharing)
 
 ## Redactors
 

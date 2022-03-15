@@ -2,19 +2,19 @@
 
 | app          | user type | feature id  | feature type | feature name           |
 | :----------- | :-------- | :---------- | :----------- | :--------------------- |
-| eventhos-web | admin     | feature_015 | web          | update user roles form |
+| eventhos-web | admin     | feature_014 | web          | update user roles form |
 
 An admin updates the roles of a user.
 
 ## Steps
 
-### Go to the users page and in the table click update actions
+### Go to the users page and in the table click update role
 
-[![name-video](https://i.ibb.co/HYKX5s6/video-player.png)](http://google.com.au/)
+:video_camera: [guide video](https://drive.google.com/file/d/1UShpIzVeVzBloKIQ20xZWOIF56sAzYIo/view?usp=sharing)
 
 ### Select the roles and their respective roles
 
-[![name-video](https://i.ibb.co/HYKX5s6/video-player.png)](http://google.com.au/)
+:video_camera: [guide video](https://drive.google.com/file/d/1st1kq_0-Ws8X56eGAyFtEi7prRcBPWNM/view?usp=sharing)
 
 ## Redactors
 

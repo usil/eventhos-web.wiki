@@ -2,7 +2,7 @@
 
 | app          | user type | feature id  | feature type | feature name         |
 | :----------- | :-------- | :---------- | :----------- | :------------------- |
-| eventhos-web | admin     | feature_030 | web          | create contract form |
+| eventhos-web | admin     | feature_029 | web          | create contract form |
 
 An admin creates a contract.
 
@@ -15,7 +15,7 @@ An admin creates a contract.
 
 ### Go to the contract page and fill in the form
 
-[![name-video](https://i.ibb.co/HYKX5s6/video-player.png)](http://google.com.au/)
+:video_camera: [guide video](https://drive.google.com/file/d/17OKQaEPwQz6aahWZxglsYxvX8yV2KuB4/view?usp=sharing)
 
 ## Redactors
 

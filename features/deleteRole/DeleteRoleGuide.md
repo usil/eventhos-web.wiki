@@ -2,7 +2,7 @@
 
 | app          | user type | feature id  | feature type | feature name |
 | :----------- | :-------- | :---------- | :----------- | :----------- |
-| eventhos-web | admin     | feature_017 | web          | delete role  |
+| eventhos-web | admin     | feature_016 | web          | delete role  |
 
 An admin can delete a role.
 
@@ -10,7 +10,7 @@ An admin can delete a role.
 
 ### Go to the roles page and in the table click delete role
 
-[![name-video](https://i.ibb.co/HYKX5s6/video-player.png)](http://google.com.au/)
+:video_camera: [guide video](https://drive.google.com/file/d/1hOcHqk9HeWrcd6JQHid1bMLAf5d7iiTN/view?usp=sharing)
 
 ## Redactors
 

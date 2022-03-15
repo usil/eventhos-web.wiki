@@ -10,11 +10,11 @@ An admin creates application resource.
 
 ### Go to the resources page and click add resource
 
-[![name-video](https://i.ibb.co/HYKX5s6/video-player.png)](http://google.com.au/)
+:video_camera: [guide video](https://drive.google.com/file/d/1_j9JTzm6SSiGW-4qMF_KCWjXkRpTZ24X/view?usp=sharing)
 
 ### Fill in the form and create the resource
 
-[![name-video](https://i.ibb.co/HYKX5s6/video-player.png)](http://google.com.au/)
+:video_camera: [guide video](https://drive.google.com/file/d/1dYUWu-I-0BpN-hS0SmknwI5sSj9k7BzP/view?usp=sharing)
 
 ## Redactors
 

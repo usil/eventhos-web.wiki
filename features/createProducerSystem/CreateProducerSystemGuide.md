@@ -2,7 +2,7 @@
 
 | app          | user type | feature id  | feature type | feature name                |
 | :----------- | :-------- | :---------- | :----------- | :-------------------------- |
-| eventhos-web | admin     | feature_020 | web          | create producer system form |
+| eventhos-web | admin     | feature_019 | web          | create producer system form |
 
 An admin creates a producer system
 
@@ -14,7 +14,7 @@ An admin creates a producer system
 
 ### Go to the systems page and fill in the form
 
-[![name-video](https://i.ibb.co/HYKX5s6/video-player.png)](http://google.com.au/)
+:video_camera: [guide video](https://drive.google.com/file/d/15ptKVO9xzt9hVuOgpvtOzPNKMB5kDP6B/view?usp=sharing)
 
 ## Redactors
 

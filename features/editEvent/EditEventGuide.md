@@ -2,7 +2,7 @@
 
 | app          | user type | feature id  | feature type | feature name    |
 | :----------- | :-------- | :---------- | :----------- | :-------------- |
-| eventhos-web | admin     | feature_025 | web          | edit event form |
+| eventhos-web | admin     | feature_024 | web          | edit event form |
 
 An admin edits an event
 
@@ -14,11 +14,11 @@ An admin edits an event
 
 ### Go to the events page and in the table click edit
 
-[![name-video](https://i.ibb.co/HYKX5s6/video-player.png)](http://google.com.au/)
+:video_camera: [guide video](https://drive.google.com/file/d/1N_o-n0jyMrceX_mMp7w3QmhXY84udHSw/view?usp=sharing)
 
 ### Change the needed values in the form
 
-[![name-video](https://i.ibb.co/HYKX5s6/video-player.png)](http://google.com.au/)
+:video_camera: [guide video](https://drive.google.com/file/d/1lF_VWysf0o02ZEfXSeS2AvtyJINLNqWH/view?usp=sharing)
 
 ## Redactors
 

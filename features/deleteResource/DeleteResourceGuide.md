@@ -2,7 +2,7 @@
 
 | app          | user type | feature id  | feature type | feature name                |
 | :----------- | :-------- | :---------- | :----------- | :-------------------------- |
-| eventhos-web | admin     | feature_016 | web          | delete application resource |
+| eventhos-web | admin     | feature_015 | web          | delete application resource |
 
 An admin can delete an application resource.
 
@@ -10,7 +10,7 @@ An admin can delete an application resource.
 
 ### Go to the application resource page and in the table click delete resource
 
-[![name-video](https://i.ibb.co/HYKX5s6/video-player.png)](http://google.com.au/)
+:video_camera: [guide video](https://drive.google.com/file/d/1Zv0fliZO-njyIaOMVTNaVdtVN9uPxcHX/view?usp=sharing)
 
 ## Redactors
 
