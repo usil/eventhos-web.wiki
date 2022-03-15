@@ -1,4 +1,4 @@
-# User Login: User guide video
+# Create resource: User guide video
 
 | app          | user type | feature id  | feature type | feature name         |
 | :----------- | :-------- | :---------- | :----------- | :------------------- |
@@ -8,7 +8,7 @@ An admin creates application resource.
 
 ## Steps
 
-### Go to the resources page and click create resource
+### Go to the resources page and click add resource
 
 [![name-video](https://i.ibb.co/HYKX5s6/video-player.png)](http://google.com.au/)
 

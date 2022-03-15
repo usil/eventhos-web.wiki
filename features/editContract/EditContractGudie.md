@@ -1,23 +1,22 @@
-# User Login: User guide video
+# Edit contract: User guide video
 
 | app          | user type | feature id  | feature type | feature name       |
 | :----------- | :-------- | :---------- | :----------- | :----------------- |
-| eventhos-web | admin     | feature_004 | web          | create client form |
+| eventhos-web | admin     | feature_031 | web          | edit contract form |
 
-An admin creates a client.
+An admin edits a contract
 
 ## Steps
 
 ### Previous steps
 
-- [[CreateResourceGuide]]
-- [[CreateRoleGuide]]
+- [[CreateContractGuide]]
 
-### Go to the clients page and click create client
+### Go to the contracts page and in the table click edit
 
 [![name-video](https://i.ibb.co/HYKX5s6/video-player.png)](http://google.com.au/)
 
-### Fill in the form and create the client
+### Change the needed values in the form
 
 [![name-video](https://i.ibb.co/HYKX5s6/video-player.png)](http://google.com.au/)
 

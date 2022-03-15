@@ -1,23 +1,18 @@
-# User Login: User guide video
+# Edit client: User guide video
 
 | app          | user type | feature id  | feature type | feature name     |
 | :----------- | :-------- | :---------- | :----------- | :--------------- |
-| eventhos-web | admin     | feature_005 | web          | create user form |
+| eventhos-web | admin     | feature_008 | web          | edit client form |
 
-An admin creates an user.
+Edit client information
 
 ## Steps
 
-### Previous steps
-
-- [[CreateResourceGuide]]
-- [[CreateRoleGuide]]
-
-### Go to the clients page and click create user
+### Go to the clients page and in the table click edit client
 
 [![name-video](https://i.ibb.co/HYKX5s6/video-player.png)](http://google.com.au/)
 
-### Fill in the form and create the user
+### Fill in the form to edit the client
 
 [![name-video](https://i.ibb.co/HYKX5s6/video-player.png)](http://google.com.au/)
 

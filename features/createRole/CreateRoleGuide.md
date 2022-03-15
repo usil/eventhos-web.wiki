@@ -1,4 +1,4 @@
-# User Login: User guide video
+# Create role: User guide video
 
 | app          | user type | feature id  | feature type | feature name     |
 | :----------- | :-------- | :---------- | :----------- | :--------------- |
@@ -12,7 +12,7 @@ An admin creates a subject role.
 
 - [[CreateResourceGuide]]
 
-### Go to the roles page and click create role
+### Go to the roles page and click add role
 
 [![name-video](https://i.ibb.co/HYKX5s6/video-player.png)](http://google.com.au/)
 
