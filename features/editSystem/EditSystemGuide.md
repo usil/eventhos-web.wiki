@@ -4,7 +4,7 @@
 | :----------- | :-------- | :---------- | :----------- | :--------------- |
 | eventhos-web | admin     | feature_021 | web          | edit system form |
 
-An admin edits a system
+An admin edits a system.
 
 ## Steps
 

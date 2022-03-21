@@ -4,7 +4,7 @@
 | :----------- | :-------- | :---------- | :----------- | :----------------- |
 | eventhos-web | admin     | feature_030 | web          | edit contract form |
 
-An admin edits a contract
+An admin edits a contract.
 
 ## Steps
 

@@ -4,7 +4,7 @@
 | :----------- | :-------- | :---------- | :----------- | :----------- |
 | eventhos-web | admin     | feature_025 | web          | delete event |
 
-An admin can delete an event
+An admin can delete an event.
 
 ## Steps
 

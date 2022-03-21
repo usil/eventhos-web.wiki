@@ -1,0 +1,51 @@
+# Create contract: Functional document
+
+| app          | feature id  | feature type | feature name         |
+| :----------- | ----------- | :----------- | :------------------- |
+| eventhos-web | feature_029 | web          | create contract form |
+
+An admin creates a contract.
+
+## Authentication
+
+-####LINK/REPLACE####-
+
+## Full functional video
+
+:video_camera: [full video](https://drive.google.com/file/d/1rp8Onu1fO708OVVFIR5RcgjXadpHTj8Q/view)
+
+### Authorization
+
+Video timestamp: [0:08](https://drive.google.com/file/d/1rp8Onu1fO708OVVFIR5RcgjXadpHTj8Q/view?t=8s)
+
+| Role  | Option | Type |
+| :---- | :----- | :--- |
+| admin | `*`    | web  |
+
+### User UI Flow
+
+Video timestamp: [0:25](https://drive.google.com/file/d/1rp8Onu1fO708OVVFIR5RcgjXadpHTj8Q/view?t=25s)
+
+| Local                                      |
+| ------------------------------------------ |
+| `http://localhost:4200/dashboard/contract` |
+
+### Flow chart
+
+Video timestamp: [0:50](https://drive.google.com/file/d/1rp8Onu1fO708OVVFIR5RcgjXadpHTj8Q/view?t=50s)
+
+![flow-diagram](https://drive.google.com/uc?export=view&id=1_NwlZ7_xuft9xzhtEEKf1nK-NHNVKw7P)
+
+## Change history
+
+Ticket/Issues or a some id related to the project
+
+| Stakeholder       | Project Manager | Team         | Date       | Description            |
+| :---------------- | :-------------- | :----------- | :--------- | :--------------------- |
+| usil architecture | Richard Leon    | Luis Huertas | 17-03-2022 | Version 0.0.2 released |
+
+## Redactors
+
+| redactor     | last updated |
+| :----------- | ------------ |
+| Luis Huertas | 14 Mar 2020  |

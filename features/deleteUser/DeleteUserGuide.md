@@ -2,7 +2,7 @@
 
 | app          | user type | feature id  | feature type | feature name |
 | :----------- | :-------- | :---------- | :----------- | :----------- |
-| eventhos-web | admin     | feature_018 | web          | delete role  |
+| eventhos-web | admin     | feature_018 | web          | delete user  |
 
 An admin can delete a user.
 

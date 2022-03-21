@@ -4,7 +4,7 @@
 | :----------- | :-------- | :---------- | :----------- | :--------------- |
 | eventhos-web | admin     | feature_008 | web          | edit client form |
 
-Edit client information
+Edit client information.
 
 ## Steps
 

@@ -4,7 +4,7 @@
 | :----------- | :-------- | :---------- | :----------- | :------------- |
 | eventhos-web | admin     | feature_013 | web          | edit user form |
 
-Edit user information
+Edit user information.
 
 ## Steps
 

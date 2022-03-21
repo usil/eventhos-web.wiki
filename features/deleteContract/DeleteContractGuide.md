@@ -4,7 +4,7 @@
 | :----------- | :-------- | :---------- | :----------- | :-------------- |
 | eventhos-web | admin     | feature_031 | web          | delete contract |
 
-An admin can delete an event
+An admin can delete a contract.
 
 ## Steps
 

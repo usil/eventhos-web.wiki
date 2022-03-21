@@ -4,7 +4,7 @@
 | :----------- | :-------- | :---------- | :----------- | :-------------- |
 | eventhos-web | admin     | feature_024 | web          | edit event form |
 
-An admin edits an event
+An admin edits an event.
 
 ## Steps
 

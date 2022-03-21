@@ -4,7 +4,7 @@
 | :----------- | :-------- | :---------- | :----------- | :------------ |
 | eventhos-web | admin     | feature_022 | web          | delete system |
 
-An admin can delete a system
+An admin can delete a system.
 
 ## Steps
 

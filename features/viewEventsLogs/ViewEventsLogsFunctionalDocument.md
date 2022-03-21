@@ -1,0 +1,73 @@
+# View events logs: Functional document
+
+| app          | feature id  | feature type | feature name     |
+| :----------- | ----------- | :----------- | :--------------- |
+| eventhos-web | feature_032 | web          | view events logs |
+
+An admin edits an event
+
+## Authentication
+
+-####LINK/REPLACE####-
+
+## Full functional video
+
+:video_camera: [full video](https://drive.google.com/file/d/1iZ6zFDnAdNJ5xKk4vWie0WvYwruojGei/view)
+
+### Authorization
+
+Video timestamp: [0:08](https://drive.google.com/file/d/1iZ6zFDnAdNJ5xKk4vWie0WvYwruojGei/view?t=8s)
+
+| Role  | Option | Type |
+| :---- | :----- | :--- |
+| admin | `*`    | web  |
+
+### User UI Flow
+
+Video timestamp: [0:25](https://drive.google.com/file/d/1iZ6zFDnAdNJ5xKk4vWie0WvYwruojGei/view?t=25s)
+
+| Step | Local                                                                                                                                          |
+| ---- | ---------------------------------------------------------------------------------------------------------------------------------------------- |
+| 01   | `http://localhost:4200/dashboard/events-logs/logs-list`                                                                                        |
+| 02   | `http://localhost:4200/dashboard/events-logs/logs-list/event-contracts?receivedEventId=<receivedEventId>`                                      |
+| 03   | `http://localhost:4200/dashboard/events-logs/logs-list/event-contracts/contract-details?receivedEventId=<receivedEventId>&detailId=<detailId>` |
+
+### Flow chart
+
+Video timestamp: [1:50](https://drive.google.com/file/d/1iZ6zFDnAdNJ5xKk4vWie0WvYwruojGei/view?t=1m50s)
+
+<!-- @startuml
+start
+:User want to view the events logs;
+:User goes to the events logs page;
+if(User want to filter the events logs table) then (yes)
+ repeat :User uses the filters inputs;
+ :Table gets filtered;
+ repeat while(Users want to modify the filters) is (yes) not (no);
+endif
+if (User wants to access the received event details) then (yes)
+ :User clicks the button of the last column of the received events table in one of the rows;
+ :Platform goes to received event details and executed contracts list;
+ if(User wants to get one of the executed contracts details)
+  :User clicks the button of the last column of the contracts table in one of the rows;
+  :Platform goes to the contract execution details page;
+ endif
+endif
+stop
+@enduml  -->
+
+![flow-diagram](https://drive.google.com/uc?export=view&id=1dGqGa2A6beMZKgVL61hMsQ57yBoPGbQw)
+
+## Change history
+
+Ticket/Issues or a some id related to the project
+
+| Stakeholder       | Project Manager | Team         | Date       | Description            |
+| :---------------- | :-------------- | :----------- | :--------- | :--------------------- |
+| usil architecture | Richard Leon    | Luis Huertas | 17-03-2022 | Version 0.0.2 released |
+
+## Redactors
+
+| redactor     | last updated |
+| :----------- | ------------ |
+| Luis Huertas | 14 Mar 2020  |
