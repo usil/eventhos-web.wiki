@@ -20,4 +20,4 @@ An admin add or removes security options of a role.
 
 | redactor     | last updated |
 | :----------- | ------------ |
-| Luis Huertas | 14 Mar 2020  |
+| Luis Huertas | 14 Mar 2022  |

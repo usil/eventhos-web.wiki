@@ -12,11 +12,11 @@ An admin creates a contract.
 
 ## Full functional video
 
-:video_camera: [full video](https://drive.google.com/file/d/1rp8Onu1fO708OVVFIR5RcgjXadpHTj8Q/view)
+:video_camera: [full video](https://drive.google.com/file/d/1t80VTAoj4iRgNPvVGX15drcEgR6qF7iR/view)
 
 ### Authorization
 
-Video timestamp: [0:08](https://drive.google.com/file/d/1rp8Onu1fO708OVVFIR5RcgjXadpHTj8Q/view?t=8s)
+Video timestamp: [0:08](https://drive.google.com/file/d/1t80VTAoj4iRgNPvVGX15drcEgR6qF7iR/view?t=8s)
 
 | Role  | Option | Type |
 | :---- | :----- | :--- |
@@ -24,7 +24,7 @@ Video timestamp: [0:08](https://drive.google.com/file/d/1rp8Onu1fO708OVVFIR5Rcgj
 
 ### User UI Flow
 
-Video timestamp: [0:25](https://drive.google.com/file/d/1rp8Onu1fO708OVVFIR5RcgjXadpHTj8Q/view?t=25s)
+Video timestamp: [0:30](https://drive.google.com/file/d/1t80VTAoj4iRgNPvVGX15drcEgR6qF7iR/view?t=30s)
 
 | Local                                      |
 | ------------------------------------------ |
@@ -32,7 +32,7 @@ Video timestamp: [0:25](https://drive.google.com/file/d/1rp8Onu1fO708OVVFIR5Rcgj
 
 ### Flow chart
 
-Video timestamp: [0:50](https://drive.google.com/file/d/1rp8Onu1fO708OVVFIR5RcgjXadpHTj8Q/view?t=50s)
+Video timestamp: [0:42](https://drive.google.com/file/d/1t80VTAoj4iRgNPvVGX15drcEgR6qF7iR/view?t=42s)
 
 ![flow-diagram](https://drive.google.com/uc?export=view&id=1_NwlZ7_xuft9xzhtEEKf1nK-NHNVKw7P)
 
@@ -48,4 +48,4 @@ Ticket/Issues or a some id related to the project
 
 | redactor     | last updated |
 | :----------- | ------------ |
-| Luis Huertas | 14 Mar 2020  |
+| Luis Huertas | 14 Mar 2022  |

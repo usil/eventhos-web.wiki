@@ -16,4 +16,4 @@ An admin add or remove a long live token from a client.
 
 | redactor     | last updated |
 | :----------- | ------------ |
-| Luis Huertas | 14 Mar 2020  |
+| Luis Huertas | 14 Mar 2022  |

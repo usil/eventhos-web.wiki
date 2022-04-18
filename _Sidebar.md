@@ -8,6 +8,7 @@
 - [[SendEventWithOauth2]]
 - [[SendEventCustomBody]]
 - [[SendEventCustomHeadersQueryParams]]
+- [[SendInSyncContracts]]
 - [[ChangeSystemClass]]
 - [[ChangeActionSecurity]]
 - [[AuditReceivedEvents]]
@@ -108,6 +109,9 @@
 - View events logs
   - [[ViewEventsLogsGuide]]
   - [[ViewEventsLogsFunctionalDocument]]
+- View event and contracts order
+  - [[ViewAndEditEventsContractsOrdersGuide]]
+  - [[ViewAndEditEventsContractsOrdersFunctionalDocument]]
 
 ## Settings
 

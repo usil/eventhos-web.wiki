@@ -16,4 +16,4 @@ An admin can view the client secret of a client.
 
 | redactor     | last updated |
 | :----------- | ------------ |
-| Luis Huertas | 14 Mar 2020  |
+| Luis Huertas | 14 Mar 2022  |

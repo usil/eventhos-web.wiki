@@ -14,14 +14,14 @@ An admin edits a contract.
 
 ### Go to the contracts page and in the table click edit
 
-:video_camera: [guide video](https://drive.google.com/file/d/16OrzsafaLdBgdOwCRI-xA0PsWuCawpnq/view?usp=sharing)
+:video_camera: [guide video](https://drive.google.com/file/d/1PwwHOOa2TNGd4piJvNSLg5Y1EAnTE_FL/view?usp=sharing)
 
 ### Change the needed values in the form
 
-:video_camera: [guide video](https://drive.google.com/file/d/1Cj_zejqOA7FRzJba_H-OnyrTwXJjTKiF/view?usp=sharing)
+:video_camera: [guide video](https://drive.google.com/file/d/1Sdxw8k5voigp1DyNgu7GZgBFtoaja697/view?usp=sharing)
 
 ## Redactors
 
 | redactor     | last updated |
 | :----------- | ------------ |
-| Luis Huertas | 14 Mar 2020  |
+| Luis Huertas | 14 Mar 2022  |

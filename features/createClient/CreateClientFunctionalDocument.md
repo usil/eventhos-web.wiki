@@ -98,4 +98,4 @@ Ticket/Issues or a some id related to the project
 
 | redactor     | last updated |
 | :----------- | ------------ |
-| Luis Huertas | 14 Mar 2020  |
+| Luis Huertas | 14 Mar 2022  |

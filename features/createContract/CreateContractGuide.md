@@ -15,10 +15,10 @@ An admin creates a contract.
 
 ### Go to the contract page and fill in the form
 
-:video_camera: [guide video](https://drive.google.com/file/d/17OKQaEPwQz6aahWZxglsYxvX8yV2KuB4/view?usp=sharing)
+:video_camera: [guide video](https://drive.google.com/file/d/1RDWeIe4ZNkjccPNlInshwJRN9VTm_cos/view?usp=sharing)
 
 ## Redactors
 
 | redactor     | last updated |
 | :----------- | ------------ |
-| Luis Huertas | 14 Mar 2020  |
+| Luis Huertas | 14 Mar 2022  |
