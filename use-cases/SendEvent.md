@@ -6,6 +6,7 @@ In this video it will be shown how to conduce this use case.
 
 ## received_event
 
+received_request encr
 ```
 {
           headers: req.headers,
