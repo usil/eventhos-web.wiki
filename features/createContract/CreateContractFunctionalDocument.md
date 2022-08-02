@@ -36,6 +36,13 @@ Video timestamp: [0:42](https://drive.google.com/file/d/1t80VTAoj4iRgNPvVGX15drc
 
 ![flow-diagram](https://drive.google.com/uc?export=view&id=1_NwlZ7_xuft9xzhtEEKf1nK-NHNVKw7P)
 
+### Order feature
+
+- by default order is zero
+- orders with same value are executed in parallel
+- orders with sequential values, are executed sequentially 
+- a mix of previous values, works!
+
 ## Change history
 
 Ticket/Issues or a some id related to the project
