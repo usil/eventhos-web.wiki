@@ -13,7 +13,10 @@ These objects body, query params, headers, oauth2-response are merged in one to 
   "body" : {....},
   "query" : {....},
   "headers" : {....},
-  "oauthResponse" : {....}
+  "oauthResponse" : {
+    "body" : {....},
+    "headers" : {....}
+  }
 }
 ```
 
