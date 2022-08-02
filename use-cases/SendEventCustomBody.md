@@ -16,3 +16,9 @@ These objects body, query params, headers, oauth2-response are merged in one to 
   "oauthResponse" : {....}
 }
 ```
+
+## Jsopath
+
+```
+${.body.userId}
+```
