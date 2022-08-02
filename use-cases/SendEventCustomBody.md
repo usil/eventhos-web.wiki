@@ -25,3 +25,11 @@ These objects body, query params, headers, oauth2-response are merged in one to 
 ```
 ${.body.userId}
 ```
+
+## Oauth2 Client Security
+
+![image](https://user-images.githubusercontent.com/3322836/182416351-0eed55f1-95dd-417f-8b3e-85f4b4f0f9a8.png)
+
+clientid/clientsecret are sent as json
+
+oauthResponse.body oauthResponse.headers will contain the data ready to be used with jsonpath
