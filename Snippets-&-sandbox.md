@@ -26,3 +26,16 @@ console.log(height)
        height: ${100 * (1 / scaleState)}%`);
   }
 ```
+
+```
+@media only screen and (max-width: 1400px) {
+  body {
+    #zoom: 80%;
+  }
+}
+
+.zoom_9 {
+  transform: scale(.9);
+  transform-origin: top left;
+}
+```
