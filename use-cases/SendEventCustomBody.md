@@ -26,6 +26,13 @@ These objects body, query params, headers, oauth2-response are merged in one to 
 ${.body.userId}
 ```
 
+## Forward original body
+
+```json
+{}
+```
+
+
 ## Oauth2 Client Security
 
 ![image](https://user-images.githubusercontent.com/3322836/182416351-0eed55f1-95dd-417f-8b3e-85f4b4f0f9a8.png)
