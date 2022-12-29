@@ -19,18 +19,23 @@ These objects body, query params, headers, oauth2-response are merged in one to 
   }
 }
 ```
-
-## Jsopath
-
-```
-${.body.userId}
-```
-
 ## Forward original body
 
 ```json
 {}
 ```
+
+
+## Ejemplo custom body
+
+```
+{
+  "userId" : "${.body.userId}",
+  "foo" :  "bar"
+}
+```
+
+
 
 
 ## Oauth2 Client Security
