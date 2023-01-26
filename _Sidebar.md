@@ -2,6 +2,18 @@
 
 - [[Home]]
 
+## Configurations
+
+- [[Settings.json|settings]]
+
+## package.json
+
+- [[package.json|package.json]]
+
+## Angular
+
+- [[Angular|angular]]
+
 ## Use cases
 
 - [[SendEvent]]

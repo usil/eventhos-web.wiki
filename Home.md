@@ -1,6 +1,16 @@
-# Eventhos Web Platform v1.0.0
+# eventhos-web
 
-This the web platform to use eventhos.
+## What is eventhos?
+
+Eventhos is an open source platform that some principles of Event Driven Architectures to improve the integration or choreography between company systems.
+
+Here a minimalist High Level Diagram
+
+![](https://www.planttext.com/api/plantuml/png/LOv13e0W30JlVGNXpXSCFp556Y11CBJgzyM3YhVjP9fTou9DzZL3eqMmX4oA3f9OUSOjAMIb-rrkO3hGm58RXiywoVsj3ZHu57J8f9u0eszQ2b7CD5R1MFiAxxkbullC2m00)
+
+To take a deep look into how eventhos works check the [documentation](https://github.com/usil/eventhos/wiki).
+
+In this repository you will find the code of the artifact called **eventhos-web**
 
 ## Technologies Used
 
@@ -9,33 +19,52 @@ This the web platform to use eventhos.
 
 ## Requirement
 
-- Nodejs >12
+- Nodejs >=14
 
-## Dynamic Settings
+## Environment variables
 
-You will only have to use one settings file. For more info about this take a look at: <https://github.com/usil/nodeboot-spa-server>.
+Following the [third commandment](https://12factor.net/config) we use environment variables to handle the configurations
 
-- Just modify the included `settings.json` file, with env variables that you need.
-- Only create one build instead of creating one build for each stage (testing, production, development, etc). Just modify or replace the `settings.json` file.
-- You can change the name of the file if you desire to do so, then you will need to also modify the `custom-webpack.config.js` file.
+| Variable                             | Description                                    | Default Value |
+| ------------------------------------ | ---------------------------------------------- | ------------- |
+| EVENTHOS_API_BASE_URL                       | The eventhos api base url           | NULL      |
 
-## For Development
+Variables are defined in **src/settings.json**
 
-### Adding Angular Materials
+More details about configurations [here](https://github.com/usil/eventhos-web/wiki/settings).
 
-Add the materials in the materials folder that is present in each module.
+## Security
 
-Just run `ng serve` like always. This template uses a modified angular development server.
+The authentication and authorization are managed by the api. Check [this](https://github.com/usil/eventhos-api#security) to get the login credentials
 
-## For Production
+## Manual start (developers)
 
-First use `ng build` then `npm start`, this will run `nodeboot-spa-server dist/template-dashboard -s settings.json -p 2000 --allow-routes`
+Export the required env variables or create a .env
 
-## Testing
+```js
+npm install
+npm run dev
+```
 
-You can also look a the testing here as a template. The testing only covers the general parts of the app, adding for example a new angular material component, (in a any way different to the mentioned before), will break the testing. For more info take a look at <https://angular.io/guide/testing-components-scenarios>
+By default the app runs in the **4200** port.
 
-`more functionalities in progress`
+## Manual start (production)
+
+Export the required env variables or create a .env
+
+```js
+npm install
+npm run build
+npm run start
+```
+By default the app runs in the **2110** port.
+
+## Usage
+
+The artifact **eventhos-api** is required to use this web. To start the api following one of these
+
+- https://github.com/usil/eventhos-api#manual-start-developers
+- https://github.com/usil/eventhos-api#manual-start-production
 
 ## Contributors
 
