@@ -15,6 +15,7 @@ Send an event from a producer system to a consumer system.
 
 ## Pre requisitos
 ```
+- Have administrative access.
 - Have a production system.
 - Have a consumer system.
 ```
