@@ -57,3 +57,19 @@ Select the App resource creado anteriormente y dar check al check button *.
 7. **Create Event**
 
 ![Create Event](https://user-images.githubusercontent.com/66818290/216064067-7d333821-b29d-4f87-9f3e-678e41db1cf3.png)
+
+8. **Create Action**
+
+![Create Action with Ouath2](https://user-images.githubusercontent.com/66818290/216080744-254f9312-30af-44ad-86ec-dbe1580e6bd0.png)
+
+
+```
+En el input de **secutiry** seleccionar oauth2
+
+Completar los inputs de oauth
+```
+
+![Create Action Oauth inputs](https://user-images.githubusercontent.com/66818290/216079310-1bc25fcf-2841-4282-9c2d-7f3792572d6c.png)
+![image](https://user-images.githubusercontent.com/66818290/216079655-3a082ce6-7570-4adf-866f-8225b3a54ffe.png)
+
+
