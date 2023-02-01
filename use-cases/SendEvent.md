@@ -70,6 +70,15 @@ Select the App resource creado anteriormente y dar check al check button *.
 
 ![Create Contract](https://user-images.githubusercontent.com/66818290/216067008-e983c716-edb6-4ef7-9246-153fcc0016e3.png)
 
+10. **Use tool to run the event and its associated contracts**
+
+```text
+- Send a **event-identifier** and **access-key**.
+- Should be return a successful message.
+- Should be execute endpoint saved in actions to consumer system.
+```
+
+![image](https://user-images.githubusercontent.com/66818290/216069122-d9f19ac8-a7bf-47ac-8844-da6ae81d7467.png)
 
 
 
