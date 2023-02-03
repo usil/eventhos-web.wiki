@@ -60,16 +60,41 @@ Select the App resource creado anteriormente y dar check al check button *.
 
 8. **Create Action**
 
-![Create Action with Ouath2](https://user-images.githubusercontent.com/66818290/216080744-254f9312-30af-44ad-86ec-dbe1580e6bd0.png)
+```text
+- En el input de security selecciónar oauth2_client
+```
+![image](https://user-images.githubusercontent.com/66818290/216729117-1d93025e-668e-453c-95c9-4683faf24cbc.png)
 
+```text
+- Completa los inputs del oauth
+- En el primer input **token generation url** se debe poner la url la cual genera el token de acceso.
+- En el segundo input **token client id** se debe poner el token generado al crear el cliente.
+- En el tercer input **token client secret** se debe poner el token generado al crear el cliente
 
 ```
-En el input de **secutiry** seleccionar oauth2
-
-Completar los inputs de oauth
-```
-
 ![Create Action Oauth inputs](https://user-images.githubusercontent.com/66818290/216079310-1bc25fcf-2841-4282-9c2d-7f3792572d6c.png)
+
+```text
+- En los inputs para mandar los headers realizar lo siguiente
+```
 ![image](https://user-images.githubusercontent.com/66818290/216079655-3a082ce6-7570-4adf-866f-8225b3a54ffe.png)
 
+```text
+- Debe quedar algo parecido a la siguiente imagen
+```
 
+![Create Action with Ouath2](https://user-images.githubusercontent.com/66818290/216080744-254f9312-30af-44ad-86ec-dbe1580e6bd0.png)
+
+9. **Create Contract**
+
+![Create Contract 0auth2](https://user-images.githubusercontent.com/66818290/216730952-452e767b-113e-4583-8bcc-5c9545fa9b61.png)
+
+10. **Use tool to run the event and its associated contracts**
+
+```text
+- Send a **event-identifier** and **access-key**.
+- Should be return a successful message.
+- Should be execute endpoint saved in actions to consumer system.
+```
+
+![image](https://user-images.githubusercontent.com/66818290/216731161-8f95ebf8-c1ee-4ec1-aea7-1e7a5fe74bda.png)
