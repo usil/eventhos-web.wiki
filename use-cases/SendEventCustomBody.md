@@ -112,3 +112,15 @@ Select the App resource creado anteriormente y dar check al check button *.
 ![Create Client 1](https://user-images.githubusercontent.com/66818290/215912876-355d17ba-4629-444d-9bc0-1e73b9795a8d.png)
 ![Create Client 2](https://user-images.githubusercontent.com/66818290/216036615-c997697c-3652-4394-8168-1cfa34b41603.png)
 ![Create Client 3](https://user-images.githubusercontent.com/66818290/216037048-268eaa50-464a-42b7-a402-b2a8dee6da00.png)
+
+5. **Create producer system**
+
+![Create Producer System](https://user-images.githubusercontent.com/66818290/216062640-41c17c73-c424-4a1c-a907-47ba65d7d0fb.png)
+
+6. **Create consumer system**
+
+![Create Consumer System](https://user-images.githubusercontent.com/66818290/216063285-08862ac8-2c27-4f56-8b57-a460ceeacaa8.png)
+
+7. **Create Event**
+
+![Create Event](https://user-images.githubusercontent.com/66818290/216064067-7d333821-b29d-4f87-9f3e-678e41db1cf3.png)
