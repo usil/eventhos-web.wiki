@@ -120,7 +120,27 @@ Select the App resource creado anteriormente y dar check al check button *.
 6. **Create consumer system**
 
 ![Create Consumer System](https://user-images.githubusercontent.com/66818290/216063285-08862ac8-2c27-4f56-8b57-a460ceeacaa8.png)
-
 7. **Create Event**
 
 ![Create Event](https://user-images.githubusercontent.com/66818290/216064067-7d333821-b29d-4f87-9f3e-678e41db1cf3.png)
+
+8. **Create Action**
+
+First parth <br>
+![image](https://user-images.githubusercontent.com/66818290/217098877-00df4082-ffbc-4167-b1c0-df06573ef2f9.png)
+
+Second parth.
+```text
+This is a example of custom body, should be write with json path.
+```
+![image](https://user-images.githubusercontent.com/66818290/217099083-04abd19b-377f-493a-b681-74b00ec12e87.png)
+
+9. **Create Contract**
+
+```text
+- The input **Mail recipients on error** is optional. They are the mails that received an email when an error appears.
+```
+
+![Creare Contract Custom Body](https://user-images.githubusercontent.com/66818290/217101237-8a2a1b1d-19e1-4fc9-9ea9-62918ba78f6f.png)
+
+
