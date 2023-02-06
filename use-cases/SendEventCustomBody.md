@@ -143,5 +143,18 @@ This is a example of custom body, should be write with json path.
 
 ![Creare Contract Custom Body](https://user-images.githubusercontent.com/66818290/217101237-8a2a1b1d-19e1-4fc9-9ea9-62918ba78f6f.png)
 
-10.
+10. **Use tool to run the event and its associated contracts**
+
+```text
+- Send a **event-identifier** and **access-key**.
+- Send in the body the parameters expected and written in the action.
+- Should be return a successful message.
+- Should be execute endpoint saved in actions to consumer system.
+```
+Send a event-identifier and access-key. <br>
+![image](https://user-images.githubusercontent.com/66818290/216069122-d9f19ac8-a7bf-47ac-8844-da6ae81d7467.png)
+
+Send the parameters in the body. <br>
+![image](https://user-images.githubusercontent.com/66818290/217103589-ea62abcc-5c06-4623-bdc4-0440c912c7e3.png)
+
 
