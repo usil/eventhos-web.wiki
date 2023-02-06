@@ -157,4 +157,9 @@ Send a event-identifier and access-key. <br>
 Send the parameters in the body. <br>
 ![image](https://user-images.githubusercontent.com/66818290/217103589-ea62abcc-5c06-4623-bdc4-0440c912c7e3.png)
 
+In the consumer system, I should receive the parameters sent. <br>
+![image](https://user-images.githubusercontent.com/66818290/217104348-61d60564-5018-44a3-bc6f-3dad10e6e4a0.png)
+
+
+
 
