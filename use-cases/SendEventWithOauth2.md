@@ -66,21 +66,20 @@ Select the App resource creado anteriormente y dar check al check button *.
 ![image](https://user-images.githubusercontent.com/66818290/216729117-1d93025e-668e-453c-95c9-4683faf24cbc.png)
 
 ```text
-- Completa los inputs del oauth
-- En el primer input **token generation url** se debe poner la url la cual genera el token de acceso.
-- En el segundo input **token client id** se debe poner el token generado al crear el cliente.
-- En el tercer input **token client secret** se debe poner el token generado al crear el cliente
-
+- Complete the oauth inputs.
+- In the first input **token generation url** you must put the url which generates the access token.
+- In the second input **token client id** you must put the token generated when creating the client.
+- In the third input **token client secret** you must put the token generated when creating the client.
 ```
 ![Create Action Oauth inputs](https://user-images.githubusercontent.com/66818290/216079310-1bc25fcf-2841-4282-9c2d-7f3792572d6c.png)
 
 ```text
-- En los inputs para mandar los headers realizar lo siguiente
+- In the inputs to send the headers do the following ...
 ```
 ![image](https://user-images.githubusercontent.com/66818290/216079655-3a082ce6-7570-4adf-866f-8225b3a54ffe.png)
 
 ```text
-- Debe quedar algo parecido a la siguiente imagen
+- It should look something like the following image ...
 ```
 
 ![Create Action with Ouath2](https://user-images.githubusercontent.com/66818290/216080744-254f9312-30af-44ad-86ec-dbe1580e6bd0.png)
