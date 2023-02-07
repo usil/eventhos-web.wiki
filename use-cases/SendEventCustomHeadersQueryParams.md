@@ -45,4 +45,11 @@ Send an event from a producer to a consumer system with custom headers and url q
 
 ![Create Consumer system](https://user-images.githubusercontent.com/66818290/217282650-a4b786e1-d2a5-49fe-b8b6-cdf8257e5315.png)
 
+7. **Create Event**
+
+![Create Event](https://user-images.githubusercontent.com/66818290/217282905-f80f5937-ef29-444d-a1a7-829fd4eaca5a.png)
+
+8. **Create Action**
+
+![Create Action](https://user-images.githubusercontent.com/66818290/217282960-1b9df17e-b8c0-4413-9567-798cf7bbc910.png)
 
