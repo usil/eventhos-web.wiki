@@ -1,8 +1,8 @@
 # Send an event from a producer to a consumer system with oauth2 authentication
 
-In this video it will be shown how to conduce this use case.
-
 # VIDEO
+
+In this video it will be shown how to conduce this use case.
 
 :video_camera: [video](https://drive.google.com/file/d/1znHp4XpueN7cjiDiGBwSCeiYtPJnRIeW/view?usp=sharing)
 
@@ -10,15 +10,13 @@ In this video it will be shown how to conduce this use case.
 
 ## Description
 ```
-Send an event from a producer system to a consumer system using Oauth2.
+Send an event from a producer to a consumer system with oauth2 authentication.
 ```
 
 
 ## Pre requisitos
 ```
 - Have administrative access.
-- Have a production system.
-- Have a consumer system.
 ```
 
 ## Steps
