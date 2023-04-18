@@ -4,7 +4,10 @@
 | :----------- | :-------- | :---------- | :----------- | :--------------- |
 | eventhos-web | admin     | feature_032 | web          | view events logs |
 
-An admin edits an event
+A simple list of all the received events with their status and more information 
+
+![image](https://user-images.githubusercontent.com/3322836/232848926-3faa61ec-ff1e-4c5b-a639-176643e80418.png)
+
 
 ## Steps
 
