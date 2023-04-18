@@ -27,9 +27,9 @@ These objects body, query params, headers, oauth2-response are merged in one to 
 ```
 
 
-## Ejemplo custom body
+## Forward new body
 
-input
+**source request**
 
 ```
 {
@@ -54,7 +54,7 @@ input
 }
 ```
 
-mapping
+**transformed request**
 
 ```
 {
