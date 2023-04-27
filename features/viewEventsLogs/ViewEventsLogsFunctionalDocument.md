@@ -58,6 +58,21 @@ stop
 
 ![flow-diagram](https://drive.google.com/uc?export=view&id=1dGqGa2A6beMZKgVL61hMsQ57yBoPGbQw)
 
+
+### **Direct Dependencies**
+
+![dt](https://user-images.githubusercontent.com/66818290/234897549-871e494e-c385-4662-a0b3-29e49ab009e0.png)
+
+
+| App Id     | Api Endpoint code | Api Endpoint url
+| :----------- | ------------ | :----------- |
+| Events log - list by system name | b8ab486c3326 | /event/received |
+| Events log - list by range of dates | b8ab486c3326  | /event/received |
+| Events log - list all | b8ab486c3326  | /event/received |
+| Events log - list by paginate | b8ab486c3326  | /event/received |
+
+
+
 ## Change history
 
 Ticket/Issues or a some id related to the project
@@ -71,3 +86,4 @@ Ticket/Issues or a some id related to the project
 | redactor     | last updated |
 | :----------- | ------------ |
 | Luis Huertas | 14 Mar 2022  |
+| Diego Ramos | 26 Mar 2023  |
