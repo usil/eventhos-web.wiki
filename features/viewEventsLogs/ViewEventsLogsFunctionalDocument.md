@@ -61,11 +61,34 @@ stop
 
 ### **Direct Dependencies**
 
-![dt](https://user-images.githubusercontent.com/66818290/234897549-871e494e-c385-4662-a0b3-29e49ab009e0.png)
+<!-- 
+@startmindmap
+* Events log
+** list all systems
+*** /system
+**** data base mysql
+** list by system name
+*** /event/received
+**** data base mysql
+** list by range of dates
+*** /event/received
+**** data base mysql
+** list all events log
+*** /event/received
+**** data base mysql
+** list by paginate
+*** /event/received
+**** data base mysql
+@endmindmap
+-->
+
+![image](https://user-images.githubusercontent.com/66818290/235237757-1a943bc0-d165-483a-a0ab-f8c18fcabeda.png)
+
 
 
 | App Id     | Api Endpoint code | Api Endpoint url
 | :----------- | ------------ | :----------- |
+| Events log - list all systems | 4ae998ad8b9d | /system |
 | Events log - list by system name | b8ab486c3326 | /event/received |
 | Events log - list by range of dates | b8ab486c3326  | /event/received |
 | Events log - list all | b8ab486c3326  | /event/received |
