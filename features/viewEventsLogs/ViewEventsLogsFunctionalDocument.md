@@ -89,10 +89,10 @@ stop
 | App Id     | Api Endpoint code | Api Endpoint url
 | :----------- | ------------ | :----------- |
 | Events log - list all systems | 4ae998ad8b9d | /system |
-| Events log - list by system name | b8ab486c3326 | /event/received |
-| Events log - list by range of dates | b8ab486c3326  | /event/received |
-| Events log - list all | b8ab486c3326  | /event/received |
-| Events log - list by paginate | b8ab486c3326  | /event/received |
+| Events log - list by system name | [b8ab486c3326](https://github.com/usil/eventhos-api/wiki/GetReceivedEventsTechnical#gets-the-received-events---technical) | /event/received |
+| Events log - list by range of dates | [b8ab486c3326](https://github.com/usil/eventhos-api/wiki/GetReceivedEventsTechnical#gets-the-received-events---technical)  | /event/received |
+| Events log - list all | [b8ab486c3326](https://github.com/usil/eventhos-api/wiki/GetReceivedEventsTechnical#gets-the-received-events---technical)  | /event/received |
+| Events log - list by paginate | [b8ab486c3326](https://github.com/usil/eventhos-api/wiki/GetReceivedEventsTechnical#gets-the-received-events---technical)  | /event/received |
 
 
 
