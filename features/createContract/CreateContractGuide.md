@@ -6,16 +6,19 @@
 
 An admin creates a contract.
 
-## Steps
-
-### Previous steps
+## Previous steps
 
 - [[CreateEventGuide]]
 - [[CreateActionGuide]]
 
-### Go to the contract page and fill in the form
+## Steps (Videotutorial)
 
-:video_camera: [guide video](https://drive.google.com/file/d/1RDWeIe4ZNkjccPNlInshwJRN9VTm_cos/view?usp=sharing)
+- Go to the contract page and fill in the form :video_camera: [guide video](https://drive.google.com/file/d/1RDWeIe4ZNkjccPNlInshwJRN9VTm_cos/view?usp=sharing)
+
+## Steps (Guide)
+
+![image](https://github.com/usil/eventhos-web/assets/66818290/475ec3b4-dd40-4bb8-a498-5845fc6da0df)
+
 
 ## Redactors
 
