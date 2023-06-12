@@ -17,10 +17,13 @@ An admin can create an action.
 
 ## Steps (Guide)
 
-- foo
+![image](https://github.com/usil/eventhos-web/assets/66818290/76b3b392-3fe5-40ec-b558-52d9430ff565)
+
 
 ## Redactors
 
 | redactor     | last updated |
 | :----------- | ------------ |
 | Luis Huertas | 14 Mar 2022  |
+| Diego Ramos  | 12 Jun 2023  |
+
