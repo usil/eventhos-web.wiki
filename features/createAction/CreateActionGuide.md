@@ -6,15 +6,18 @@
 
 An admin can create an action.
 
-## Steps
-
-### Previous steps
+## Previous steps
 
 - [[CreateConsumerSystemGuide]]
 
-### Go to the actions page and fill in the form
+## Steps (Videotutorial)
 
+- Go to the actions page and fill in the form
 :video_camera: [guide video](https://drive.google.com/file/d/1IT8KiSzHGnuj0xDw9VHZrM3FmuN2sYAe/view?usp=sharing)
+
+## Steps (Guide)
+
+- foo
 
 ## Redactors
 
