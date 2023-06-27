@@ -15,10 +15,10 @@
 - [[Angular|angular]]
 
 ## Use cases
-
 - [[SendEvent]]
 - [[SendEventWithOauth2]]
 - [[SendEventCustomBody]]
+- [[Send event with complex request |SendEventWithComplexRequest]]
 - [[SendEventCustomHeadersQueryParams]]
 - [[SendInSyncContracts]]
 - [[ChangeSystemClass]]
