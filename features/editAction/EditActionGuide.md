@@ -26,3 +26,4 @@ An admin can delete an event
 | redactor     | last updated |
 | :----------- | ------------ |
 | Luis Huertas | 14 Mar 2022  |
+| Diego Ramos  | 28 Jun 2023  |
