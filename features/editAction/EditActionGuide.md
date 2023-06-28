@@ -6,15 +6,18 @@
 
 An admin can delete an event
 
-## Steps
-
-### Previous steps
+## Previous steps
 
 - [[CreateActionGuide]]
+
+## Steps (Videotutorial)
 
 ### Change the needed values in the edit action form
 
 :video*camera: [guide video](https://drive.google.com/file/d/1Zc5bNY1Jdx3FesR1Lq0Y2QJJG2p8bn6*/view?usp=sharing)
+
+## Steps (Guide)
+
 
 ## Redactors
 
