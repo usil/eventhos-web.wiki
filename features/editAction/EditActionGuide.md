@@ -18,6 +18,8 @@ An admin can delete an event
 
 ## Steps (Guide)
 
+![image](https://github.com/usil/eventhos-web/assets/66818290/3eda7a9a-5171-4d00-9db3-ace69a5c5c00)
+
 
 ## Redactors
 
