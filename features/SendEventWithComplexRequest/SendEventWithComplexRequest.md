@@ -12,3 +12,5 @@ if(eventContext.httpRequest.body.sex === 'M') {
 
 return request;
 ```
+
+***Nota: Remember that you cannot use vanilla javascript libraries or external things like fs, import, require, etc.***
