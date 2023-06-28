@@ -6,10 +6,10 @@
 
 A simple list of all the received events with their status and more information 
 
-![image](https://user-images.githubusercontent.com/3322836/232848926-3faa61ec-ff1e-4c5b-a639-176643e80418.png)
+![image](https://github.com/usil/eventhos-web/assets/66818290/0ed7e5ef-f880-4c2a-b879-e4cf17bd5358)
 
 
-## Steps
+## Steps (Videotutorial)
 
 ### Go to the events logs page
 
@@ -27,8 +27,15 @@ A simple list of all the received events with their status and more information
 
 :video_camera: [guide video](https://drive.google.com/file/d/1r3uLhn3jXJjtduyD4Nkp-NEmq4DMZA0A/view?usp=sharing)
 
+## Steps (Guide)
+
+![image](https://github.com/usil/eventhos-web/assets/66818290/653d0aec-36b4-4416-8e61-b6b8d1c219c6)
+
+
 ## Redactors
 
 | redactor     | last updated |
 | :----------- | ------------ |
 | Luis Huertas | 14 Mar 2022  |
+| Diego Ramos  | 28 Jun 2023  |
+
