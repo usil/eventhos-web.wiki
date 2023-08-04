@@ -76,6 +76,10 @@ Select the App resource creado anteriormente y dar check al check button *.
 ```
 ![image](https://user-images.githubusercontent.com/66818290/216079655-3a082ce6-7570-4adf-866f-8225b3a54ffe.png)
 
+```
+${.oauthResponse.body.access_token}
+```
+
 ```text
 - It should look something like the following image ...
 ```
