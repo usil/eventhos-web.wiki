@@ -1,4 +1,4 @@
-# Eventhos
+# Eventhos Web
 
 - [[Home]]
 
@@ -6,9 +6,9 @@
 
 - [[Settings.json|settings]]
 
-## package.json
+## Deployment
 
-- [[package.json|package.json]]
+- [[Docker|deployment_docker]]
 
 ## Angular
 
@@ -138,3 +138,7 @@
 ## Api
 
 - [eventhos-api](https://github.com/usil/eventhos-api/wiki)
+
+## CDN
+
+- [[CDN]]
